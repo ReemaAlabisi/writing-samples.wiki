@@ -30,7 +30,7 @@ Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image]("https://github.com/ReemaAlabisi/writing-samples/blob/main/Daisy_flower.webp")
+![image](https://github.com/ReemaAlabisi/writing-samples/blob/main/Daisy_flower.webp)
 
 
 <div align="left">
