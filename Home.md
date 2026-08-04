@@ -12,7 +12,7 @@ Here comes my text. The next one is a set of steps:
 1. Step 1.
 2. Step 2....
 
-[jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+[my email](mailto:reemaalabisi@gmail.com)
 * 1. 1. 1. 
 1. 
 1. 
@@ -30,7 +30,7 @@ Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image]()
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
