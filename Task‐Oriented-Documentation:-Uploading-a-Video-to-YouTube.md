@@ -1,147 +1,113 @@
 # User Guide: Uploading a Video to YouTube
 
-## 1. Concept
+## Overview
 
-YouTube is a video-sharing platform that allows users to upload, watch, and share videos. This guide explains how to upload a video using the YouTube website.
+This page explains how to upload a video using the YouTube website. It provides conceptual information, step-by-step instructions, and reference information to help new users successfully publish a video.
 
 ---
 
-## 2. Before You Begin
+# Concept
 
-Before uploading a video, make sure that:
+## Summary
+
+YouTube is a video-sharing platform that allows users to upload, watch, and share videos. This guide explains how to upload a video using the YouTube website.
+
+## Detailed Overview
+
+Before uploading a video, users should have a Google account, sign in to YouTube, prepare their video file, and understand the available visibility options. During the upload process, YouTube allows users to add a title, description, thumbnail, audience settings, and visibility preferences before publishing the video.
+
+## Example
+
+For example, a student can upload a class presentation and choose **Unlisted** so that only users with the link can watch it.
+
+---
+
+# Task
+
+## Summary
+
+This task explains how to upload a video to YouTube.
+
+## Prerequisites
+
+Before you begin, make sure that:
 
 - You have a Google account.
 - You are signed in to YouTube.
 - You have a stable internet connection.
 - Your video file is ready.
 
----
+## Steps
 
-# Task 1: Upload a Video
+### Upload a Video
 
-Follow these steps to upload a video:
+1. Open YouTube in your web browser.
 
-### Step 1
+   > 📷 **Screenshot 1:** YouTube Home Page
 
-Open YouTube in your web browser.
+2. Sign in to your Google account if you are not already signed in.
 
-> 📷 **Insert Screenshot 1:** YouTube Home Page
+   > 📷 **Screenshot 2:** Sign In Button
 
----
+3. Click the **Create (+)** button in the upper-right corner.
 
-### Step 2
+   > 📷 **Screenshot 3:** Create Button
 
-Sign in to your Google account if you are not already signed in.
+4. Select **Upload video**.
 
-> 📷 **Insert Screenshot 2:** Sign In Button
+   > 📷 **Screenshot 4:** Upload Video Option
 
----
+5. Click **Select Files** and choose the video from your computer.
 
-### Step 3
+   > 📷 **Screenshot 5:** Select Files Window
 
-Click the **Create (+)** button in the upper-right corner.
+6. Enter the following information:
 
-> 📷 **Insert Screenshot 3:** Create Button
+   - Video title
+   - Description
+   - Thumbnail *(optional)*
 
----
+   > 📷 **Screenshot 6:** Video Details Page
 
-### Step 4
+7. Choose the audience.
 
-Select **Upload video**.
+   - Yes, it's made for kids.
+   - No, it's not made for kids.
 
-> 📷 **Insert Screenshot 4:** Upload Video Option
+8. Click **Next** until you reach the **Visibility** page.
 
----
+9. Choose one of the following visibility options:
 
-### Step 5
+   - Public
+   - Unlisted
+   - Private
 
-Click **Select Files** and choose the video from your computer.
+10. Click **Publish**.
 
-> 📷 **Insert Screenshot 5:** Select Files Window
+    Your video is now available according to the selected visibility option.
 
----
+   > 📷 **Screenshot 7:** Publish Confirmation
 
-### Step 6
+## Result
 
-Enter the following information:
+The video is uploaded successfully and becomes available according to the selected visibility option.
 
-- Video title
-- Description
-- Thumbnail *(optional)*
+## Example
 
-> 📷 **Insert Screenshot 6:** Video Details Page
-
----
-
-### Step 7
-
-Choose the audience.
-
-For example:
-
-- Yes, it's made for kids.
-- No, it's not made for kids.
-
----
-
-### Step 8
-
-Click **Next** until you reach the **Visibility** page.
-
----
-
-### Step 9
-
-Choose one of the following visibility options:
-
-- Public
-- Unlisted
-- Private
-
----
-
-### Step 10
-
-Click **Publish**.
-
-Your video is now available according to the visibility option you selected.
-
-> 📷 **Insert Screenshot 7:** Publish Confirmation
-
----
-
-# Task 2: Edit a Published Video
-
-To edit your uploaded video:
-
-1. Open **YouTube Studio**.
-2. Select **Content**.
-3. Choose the desired video.
-4. Click **Details**.
-5. Update the title, description, or thumbnail.
-6. Click **Save**.
-
----
-
-# Task 3: Delete a Video
-
-To permanently delete a video:
-
-1. Open **YouTube Studio**.
-2. Select **Content**.
-3. Hover over the video.
-4. Click the **Options (⋮)** menu.
-5. Select **Delete Forever**.
-6. Confirm the deletion.
+For example, after uploading a presentation video, a student can select **Private** so that only specific users are able to view it.
 
 ---
 
 # Reference
 
+## Summary
+
+The following table describes the available visibility options on YouTube.
+
 | Visibility Option | Description |
 |-------------------|-------------|
 | **Public** | Anyone can watch the video. |
-| **Unlisted** | Only users with the link can watch it. |
+| **Unlisted** | Only users with the link can watch the video. |
 | **Private** | Only selected users can watch the video. |
 
 ---
